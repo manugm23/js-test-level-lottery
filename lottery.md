@@ -15,9 +15,9 @@ Los ejercicios están diseñados para medir la comprensión y aplicación de est
 
 ---
 
-## Descripción Loetería
+## Descripción Lotería
 
-Este ejercicio tiene como objetivo evaluar tus conocimientos sobre JavaScript, manipulación del DOM y control de errores con try...catch. Implementarás Implementarás un pequeño sistema de lotería donde: 
+Este ejercicio tiene como objetivo evaluar tus conocimientos sobre JavaScript, manipulación del DOM y control de errores con try...catch. Implementarás un pequeño sistema de lotería donde: 
 * El usuario ingresa un número (del 1 al 10).
 * El sistema genera un número aleatorio (del 1 al 10).
 * Se muestra si el usuario ganó o perdió.
